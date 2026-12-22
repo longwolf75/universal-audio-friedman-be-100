@@ -62,3 +62,4 @@ Adopt the habit of setting Bass and Presence low from day one and trusting the c
 Universal Audio and Friedman are trademarks of their respective owners. This page is an independent write up for reference only and is not affiliated with or endorsed by either company. Product behavior and available controls may differ between versions.
 
 <!-- m:e84d6f9a49 -->
+
